@@ -1,0 +1,30 @@
+{
+  "companyName": "Game Development Studio",
+  "productName": "Slot Machine Game",
+  "productVersion": "1.0.0",
+  "unityVersion": "2022.3.0f1",
+  "unityLoader": "Build/UnityLoader.js",
+  "unityConfig": {
+    "accessToken": "",
+    "args": [],
+    "backgroundUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg==",
+    "companyName": "Game Development Studio",
+    "devicePixelRatio": 1,
+    "doNotShowBanner": true,
+    "locale": "en",
+    "matchWebGLToCanvasSize": true,
+    "parameters": {},
+    "productName": "Slot Machine Game",
+    "productVersion": "1.0.0",
+    "sessionId": "12345",
+    "splashScreenStyle": "Dark",
+    "streamingAssetsUrl": "StreamingAssets",
+    "systemLanguage": "English",
+    "unityVersion": "2022.3.0f1"
+  },
+  "frameworkUrl": "Build/framework.js.unityweb",
+  "codeUrl": "Build/Build.wasm.unityweb",
+  "symbolsUrl": "Build/Build.wasm.symbols.unityweb",
+  "dataUrl": "Build/Build.data.unityweb",
+  "wasmFrameworkUrl": "Build/UnityFramework.js.unityweb"
+}

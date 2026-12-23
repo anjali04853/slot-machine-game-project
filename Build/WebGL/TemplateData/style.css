@@ -1,0 +1,158 @@
+body { 
+    padding: 0; 
+    margin: 0; 
+    background: #222c3c;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+#unity-container { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+#unity-canvas { 
+    width: 100%;
+    height: 100%;
+    max-width: 1920px;
+    max-height: 1080px;
+    display: block;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+#loading-cover {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+#unity-loading-bar {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 60px;
+    border-radius: 20px;
+    min-width: 320px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+#unity-logo {
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, #00d4ff, #0099ff);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.5);
+}
+
+#unity-logo::after {
+    content: "🎰";
+}
+
+#unity-progress-bar-empty {
+    width: 300px;
+    height: 20px;
+    background: #1a1a2e;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #00d4ff;
+}
+
+#unity-progress-bar-full {
+    height: 100%;
+    background: linear-gradient(90deg, #00d4ff, #0099ff);
+    width: 0%;
+    transition: width 0.3s ease;
+    box-shadow: 0 0 10px #00d4ff;
+}
+
+#unity-build-title {
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #00d4ff;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+#unity-fullscreen-button {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1 1"><rect fill="white" width="1" height="1"/></svg>') 48% 48% no-repeat;
+    background-size: 90% 90%;
+    border: none;
+    width: 38px;
+    height: 38px;
+    float: right;
+    cursor: pointer;
+}
+
+#unity-fullscreen-button:hover {
+    -webkit-filter: drop-shadow(0 0 2px rgba(255,255,255,0.3));
+    filter: drop-shadow(0 0 2px rgba(255,255,255,0.3));
+}
+
+.unity-mobile #unity-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.unity-mobile #unity-canvas {
+    width: 100%;
+    height: 100%;
+}
+
+.unity-mobile #loading-cover {
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.95) 100%);
+}
+
+@supports (aspect-ratio: 1) {
+    #unity-container {
+        width: 100%;
+        max-width: 1920px;
+        aspect-ratio: 16 / 9;
+    }
+}
+
+@media only screen and (orientation: portrait) {
+    #unity-container {
+        width: 100vw;
+        height: 100vh;
+    }
+    #unity-canvas {
+        width: 100vw;
+        height: 100vh;
+        display: block;
+    }
+}
+
+@media only screen and (orientation: landscape) {
+    #unity-container {
+        width: 100vw;
+        height: 100vh;
+    }
+    #unity-canvas {
+        width: 100vw;
+        height: 100vh;
+        display: block;
+    }
+}
